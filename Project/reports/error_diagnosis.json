@@ -1,0 +1,15 @@
+{
+  "summary": "The page or element did not become ready in time, so the automation stalled before completing the flow.",
+  "root_causes": [
+    "Element or page did not become ready within the expected time window."
+  ],
+  "confidence": 0.9,
+  "suggested_fixes": [
+    "Add a longer wait or wait for a more specific page state before continuing."
+  ],
+  "evidence": {
+    "exception": "TimeoutError: waiting for selector \"#login\" failed: timeout 30000ms exceeded",
+    "logs": "page.goto timed out",
+    "screenshot_path": "screenshots/login-failure.png"
+  }
+}

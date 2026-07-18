@@ -1,0 +1,7 @@
+{
+  "difference_percent": 0.03,
+  "pass": true,
+  "status": "pass",
+  "threshold_percent": 0.1,
+  "comparison_image": "/Users/meenu/Documents/Project/reports/old_sample_vs_new_sample_comparison.png"
+}

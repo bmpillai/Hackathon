@@ -1,0 +1,22 @@
+{
+  "flows": [
+    {
+      "name": "Login",
+      "description": "Authentication flow for returning users.",
+      "confidence": 0.7,
+      "evidence": [
+        "Common for user-based websites",
+        "Requires account access"
+      ]
+    },
+    {
+      "name": "Signup",
+      "description": "Registration flow for creating a new account.",
+      "confidence": 0.6,
+      "evidence": [
+        "Common for user-based websites",
+        "Account creation entry point"
+      ]
+    }
+  ]
+}
